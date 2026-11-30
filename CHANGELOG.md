@@ -36,7 +36,7 @@
 
 ### Internal
 
-- update changelog for v4.2.1-preview.8 [skip ci]
+- update changelog for v4.2.1-preview.8
 - add text that proposes that most Error.Codes are defined in `public const string ErrorCode = "..."`
 
 ## v4.2.1-preview.8 - 2026-10-25
@@ -92,8 +92,8 @@ DevOps changes only.
 
 ### Internal
 
-- promote to stable v4.2.0 [skip ci]
-- update changelog for v4.2.0 [skip ci]
+- promote to stable v4.2.0
+- update changelog for v4.2.0
 
 ## v4.2.0 - 2026-10-10
 
@@ -103,8 +103,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v4.1.0 [skip ci]
-- update changelog for v4.1.0 [skip ci]
+- promote to stable v4.1.0
+- update changelog for v4.1.0
 
 ## v4.1.0 - 2026-10-10
 
@@ -221,8 +221,8 @@ DevOps changes only.
 
 ### Internal
 
-- promote to stable v4.0.1 [skip ci]
-- update changelog for v4.0.1 [skip ci]
+- promote to stable v4.0.1
+- update changelog for v4.0.1
 - remove unused package-projects-len output from workflows
 
 ## v4.0.1 - 2026-07-31
@@ -251,16 +251,16 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v4.0.0 [skip ci]
-- update changelog for v4.0.0 [skip ci]
-- enhance conventions for instance and extension methods [skip ci]
-- update conventions to include interface honesty and AI co-authorship guidelines [skip ci]
-- update conventions to include interface honesty and AI co-authorship guidelines [skip ci]
-- update conventions to clarify exception handling and testing requirements for value types and monadic types [skip ci]
-- update conventions and package versions for consistency and clarity [skip ci]
+- promote to stable v4.0.0
+- update changelog for v4.0.0
+- enhance conventions for instance and extension methods
+- update conventions to include interface honesty and AI co-authorship guidelines
+- update conventions to include interface honesty and AI co-authorship guidelines
+- update conventions to clarify exception handling and testing requirements for value types and monadic types
+- update conventions and package versions for consistency and clarity
 - update package versions for Microsoft.SourceLink.GitHub, Microsoft.Extensions.DependencyInjection, and Microsoft.Extensions.Logging.Abstractions for consistency
-- update package versions for consistency across project and templates [skip ci]
-- update System.CommandLine to 2.0.10, Microsoft.Testing.Extensions.CodeCoverage to 18.9.0, and NSubstitute to 6.0.0 for consistency [skip ci]
+- update package versions for consistency across project and templates
+- update System.CommandLine to 2.0.10, Microsoft.Testing.Extensions.CodeCoverage to 18.9.0, and NSubstitute to 6.0.0 for consistency
 - update package versions for consistency across Directory.Packages.props and lock files
 
 ## v4.0.0 - 2026-07-03
@@ -271,8 +271,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.3.8 [skip ci]
-- update changelog for v3.3.8 [skip ci]
+- promote to stable v3.3.8
+- update changelog for v3.3.8
 - **BREAKING:** update template metadata and classifications in template.json
 
 ## v3.3.8 - 2026-06-29
@@ -283,8 +283,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.3.7 [skip ci]
-- update changelog for v3.3.7 [skip ci]
+- promote to stable v3.3.7
+- update changelog for v3.3.7
 - minor changes in README.md
 
 ## v3.3.7 - 2026-06-29
@@ -295,11 +295,11 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.3.6 [skip ci]
-- update changelog for v3.3.6 [skip ci]
-- update conventions for implicit usings in .github/CONVENTIONS.md [skip ci]
-- update conventions for implicit usings in .github/CONVENTIONS.md [skip ci]
-- change `.github/copilot-instructions.md` to refer to both `CONVENTIONS.md` AND to `../CLAUDE.md` [skip ci]
+- promote to stable v3.3.6
+- update changelog for v3.3.6
+- update conventions for implicit usings in .github/CONVENTIONS.md
+- update conventions for implicit usings in .github/CONVENTIONS.md
+- change `.github/copilot-instructions.md` to refer to both `CONVENTIONS.md` AND to `../CLAUDE.md`
 
 ## v3.3.6 - 2026-06-22
 
@@ -327,13 +327,13 @@ See prereleases below.
 
 ### Fixed
 
-- update NuGet source name in release instructions [skip ci]
-- clarify instructions for uninstalling previous template version [skip ci]
-- update conventions for async handling and error management [skip ci]
+- update NuGet source name in release instructions
+- clarify instructions for uninstalling previous template version
+- update conventions for async handling and error management
 
 ### Internal
 
-- update changelog for v3.3.5 [skip ci]
+- update changelog for v3.3.5
 - update workflow names and descriptions for clarity; add common package references and usings
 - update cache clearing workflows and add Microsoft.Extensions.TimeProvider.Testing package
 - simplify pull request template by removing checklist and adding additional notes section
@@ -350,8 +350,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.3.4 [skip ci]
-- update changelog for v3.3.4 [skip ci]
+- promote to stable v3.3.4
+- update changelog for v3.3.4
 
 ## v3.3.4 - 2026-06-20
 
@@ -391,8 +391,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.3.3 [skip ci]
-- update changelog for v3.3.3 [skip ci]
+- promote to stable v3.3.3
+- update changelog for v3.3.3
 - update Copilot instructions and add Claude AI local settings
 
 ## v3.3.3 - 2026-06-15
@@ -407,10 +407,10 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.3.2 [skip ci]
-- update changelog for v3.3.2 [skip ci]
-- diff-shared sync, no code changes [skip ci]
-- sync, no code changes [skip ci]
+- promote to stable v3.3.2
+- update changelog for v3.3.2
+- diff-shared sync, no code changes
+- sync, no code changes
 - enhance documentation and repository layout
 - update README.md as well as the AI docs
 - correct filename of RefreshLockFiles.yaml
@@ -443,8 +443,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.2.0 [skip ci]
-- update changelog for v3.2.0 [skip ci]
+- promote to stable v3.2.0
+- update changelog for v3.2.0
 
 ## v3.2.0 - 2026-06-11
 
@@ -454,7 +454,7 @@ See prereleases below.
 
 ### Internal
 
-- changed comments and UI for clarity [skip ci]
+- changed comments and UI for clarity
 - update cache-pattern description for clarity
 
 ## v3.2.0-preview.1 - 2026-06-11
@@ -473,8 +473,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.1.2 [skip ci]
-- update changelog for v3.1.2 [skip ci]
+- promote to stable v3.1.2
+- update changelog for v3.1.2
 - update uninstall and install command for vm2.Templates in README
 
 ## v3.1.2 - 2026-06-10
@@ -495,8 +495,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.1.1 [skip ci]
-- update changelog for v3.1.1 [skip ci]
+- promote to stable v3.1.1
+- update changelog for v3.1.1
 
 ## v3.1.1 - 2026-06-08
 
@@ -518,11 +518,11 @@ See prereleases below.
 
 ### Added
 
-- add max generation collection thresholds to CI environment variables [skip ci]
+- add max generation collection thresholds to CI environment variables
 
 ### Internal
 
-- update changelog for v3.1.0 [skip ci]
+- update changelog for v3.1.0
 - update Microsoft.Testing.Extensions.CodeCoverage to version 18.8.0
 
 ## v3.1.0 - 2026-06-08
@@ -561,8 +561,8 @@ DevOps changes only.
 
 ### Internal
 
-- promote to stable v3.0.6 [skip ci]
-- update changelog for v3.0.6 [skip ci]
+- promote to stable v3.0.6
+- update changelog for v3.0.6
 
 ## v3.0.6 - 2026-06-05
 
@@ -576,8 +576,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.0.5 [skip ci]
-- update changelog for v3.0.5 [skip ci]
+- promote to stable v3.0.5
+- update changelog for v3.0.5
 
 ## v3.0.5 - 2026-06-05
 
@@ -591,8 +591,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.0.4 [skip ci]
-- update changelog for v3.0.4 [skip ci]
+- promote to stable v3.0.4
+- update changelog for v3.0.4
 
 ## v3.0.4 - 2026-06-05
 
@@ -606,8 +606,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.0.3 [skip ci]
-- update changelog for v3.0.3 [skip ci]
+- promote to stable v3.0.3
+- update changelog for v3.0.3
 - add guideline for using [GeneratedRegex(...)] in .NET 8+ code
 
 ## v3.0.3 - 2026-06-04
@@ -624,8 +624,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.0.2 [skip ci]
-- update changelog for v3.0.2 [skip ci]
+- promote to stable v3.0.2
+- update changelog for v3.0.2
 - update README with uninstall and install instructions to avoid template conflicts
 
 ## v3.0.2 - 2026-06-04
@@ -654,9 +654,9 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.0.1 [skip ci]
-- update changelog for v3.0.1 [skip ci]
-- update .gitattributes comments for clarity on line endings [skip ci]
+- promote to stable v3.0.1
+- update changelog for v3.0.1
+- update .gitattributes comments for clarity on line endings
 - update project configurations and conventions for Visual Studio compatibility
 
 ## v3.0.1 - 2026-05-29
@@ -667,8 +667,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.0.0 [skip ci]
-- update changelog for v3.0.0 [skip ci]
+- promote to stable v3.0.0
+- update changelog for v3.0.0
 - update vm2.TestUtilities to Version 2.0.1
 
 ## v3.0.0 - 2026-05-29
@@ -744,8 +744,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v2.0.3 [skip ci]
-- update changelog for v2.0.3 [skip ci]
+- promote to stable v2.0.3
+- update changelog for v2.0.3
 - update vm2.TestUtilities to v1.5.3
 
 ## v2.0.3 - 2026-05-26
@@ -770,8 +770,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v2.0.2 [skip ci]
-- update changelog for v2.0.2 [skip ci]
+- promote to stable v2.0.2
+- update changelog for v2.0.2
 
 ## v2.0.2 - 2026-05-26
 
@@ -791,8 +791,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v2.0.1 [skip ci]
-- update changelog for v2.0.1 [skip ci]
+- promote to stable v2.0.1
+- update changelog for v2.0.1
 
 ## v2.0.1 - 2026-05-21
 
@@ -814,8 +814,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v2.0.0 [skip ci]
-- update changelog for v2.0.0 [skip ci]
+- promote to stable v2.0.0
+- update changelog for v2.0.0
 - update README to include global installation instructions for templates
 
 ## v2.0.0 - 2026-05-21
@@ -851,7 +851,7 @@ See prereleases below.
 
 ### Fixed
 
-- description of skip-packages [skip ci]
+- description of skip-packages
 - messages
 
 ## v2.0.0-preview.6 - 2026-05-20
@@ -948,7 +948,7 @@ DevOps changes only.
 
 ### Internal
 
-- add shared conventions document for vm2 packages for claude [skip ci]
+- add shared conventions document for vm2 packages for claude
 
 ## v1.2.2-preview.4 - 2026-04-22
 
@@ -992,8 +992,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v1.2.1 [skip ci]
-- update changelog for v1.2.1 [skip ci]
+- promote to stable v1.2.1
+- update changelog for v1.2.1
 - add workflow to refresh NuGet lock files
 
 ## v1.2.1 - 2026-04-14
@@ -1022,8 +1022,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v1.2.0 [skip ci]
-- update changelog for v1.2.0 [skip ci]
+- promote to stable v1.2.0
+- update changelog for v1.2.0
 
 ## v1.2.0 - 2026-04-14
 
@@ -1052,8 +1052,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v1.1.0 [skip ci]
-- update changelog for v1.1.0 [skip ci]
+- promote to stable v1.1.0
+- update changelog for v1.1.0
 
 ## v1.1.0-preview.1 - 2026-04-12
 
@@ -1066,8 +1066,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v1.0.0 [skip ci]
-- update changelog for v1.0.0 [skip ci]
+- promote to stable v1.0.0
+- update changelog for v1.0.0
 
 ## v1.0.0-preview.2 - 2026-04-11
 
