@@ -1,5 +1,19 @@
 # Changelog
 
+## v4.3.0-preview.1 - 2026-11-30
+
+### Added
+
+- git-cliff, yaml files, CONVENTIONS
+
+### Fixed
+
+- replaced all backticks in CI.yaml with quotes
+
+### deps
+
+- moved global.json DPp and DBp to the top of the diff-share config file
+
 ## v4.2.1-preview.11 - 2026-11-16
 
 ### Fixed
