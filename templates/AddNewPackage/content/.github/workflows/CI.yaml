@@ -137,7 +137,7 @@ env:
 # <<<=== begin shared content
 jobs:
   prerun-ci:
-    # Collects CI parameters from repo environment variables (`env`), variables, and workflow_dispatch inputs,
+    # Collects CI parameters from repo environment variables ('env'), variables, and workflow_dispatch inputs,
     # and exposes them as step outputs for the next "Run CI" job.
     name: Prerun-CI
     # In this job the runner doesn't matter - we're just preparing the inputs for the next workload(s).
@@ -264,17 +264,17 @@ jobs:
           declare -x err_unexpected_error
           declare -x err_argument_type
 
-          is_boolean $skip_build      || bug "$err_argument_type" "The value of `\$skip_build` is required to be `true` or `false` (provided '$skip_build')."
-          is_boolean $skip_tests      || bug "$err_argument_type" "The value of `\$skip_tests` is required to be `true` or `false` (provided '$skip_tests')."
-          is_boolean $skip_benchmarks || bug "$err_argument_type" "The value of `\$skip_benchmarks` is required to be `true` or `false` (provided '$skip_benchmarks')."
-          is_boolean $skip_packages   || bug "$err_argument_type" "The value of `\$skip_packages` is required to be `true` or `false` (provided '$skip_packages')."
+          is_boolean $skip_build      || bug "$err_argument_type" "The value of '\$skip_build' is required to be 'true' or 'false' (provided '$skip_build')."
+          is_boolean $skip_tests      || bug "$err_argument_type" "The value of '\$skip_tests' is required to be 'true' or 'false' (provided '$skip_tests')."
+          is_boolean $skip_benchmarks || bug "$err_argument_type" "The value of '\$skip_benchmarks' is required to be 'true' or 'false' (provided '$skip_benchmarks')."
+          is_boolean $skip_packages   || bug "$err_argument_type" "The value of '\$skip_packages' is required to be 'true' or 'false' (provided '$skip_packages')."
                                       exit_if_has_bugs
 
           case $prerun_ci_result in
               success )   ;;
               failure )   exit_with_error "$failure" "The 'Prerun-CI' job of the CI pipeline failed." -ns ;;
               cancelled ) exit_with_error "$failure" "The 'Prerun-CI' job of the CI pipeline was cancelled." -ns ;;
-              skipped )   exit_with_bug   "$err_logic_error" "The 'Prerun-CI' job was skipped. Check its `if:` condition and its `needs:`." ;;
+              skipped )   exit_with_bug   "$err_logic_error" "The 'Prerun-CI' job was skipped. Check its 'if:' condition and its 'needs:'." ;;
               * )         exit_with_bug   "$err_unexpected_error" "Unexpected result '$prerun_ci_result' of the 'Prerun-CI' job: GitHub may have added a new job result." ;;
           esac
           case $run_ci_result in
