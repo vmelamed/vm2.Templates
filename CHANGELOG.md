@@ -1,5 +1,11 @@
 # Changelog
 
+## v4.3.1-preview.1 - 2026-12-01
+
+### Internal
+
+- update .gitignore
+
 ## v4.3.0 - 2026-12-01
 
 See prereleases below.
