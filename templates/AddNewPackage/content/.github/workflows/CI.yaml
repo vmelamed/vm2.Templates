@@ -207,7 +207,7 @@ jobs:
       checks: write         # Needs to create GitHub Checks
     # don't run CI on push events when skip-push is true - there is a PR that is already running CI.
     if: ${{ needs.prerun-ci.outputs.skip-push != 'true' }}
-    # This is where the most of the work is done: restore, build, test, benchmark, and package.
+    # This is where most of the work is done: restore, build, test, benchmark, and package.
     uses: vmelamed/vm2.DevOps/.github/workflows/_ci.yaml@main
     with:
       build-projects: ${{ needs.prerun-ci.outputs.build-projects }}
