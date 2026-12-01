@@ -1,5 +1,11 @@
 # Changelog
 
+## v4.3.0-preview.3 - 2026-12-01
+
+### Internal
+
+- update vm2.TestUtilities to 2.1.8
+
 ## v4.3.0-preview.2 - 2026-12-01
 
 ### Internal
