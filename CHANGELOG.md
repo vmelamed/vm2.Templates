@@ -1,5 +1,11 @@
 # Changelog
 
+## v4.3.0-preview.2 - 2026-12-01
+
+### Internal
+
+- fix grammar in a comment
+
 ## v4.3.0-preview.1 - 2026-11-30
 
 ### Added
