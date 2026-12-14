@@ -1,6 +1,17 @@
 {
     "$schema": "diff-shared.custom.schema.json",
     "action_overrides": {
+        "$comment": [
+            "Note: The files 'global.json', 'Directory.Build.props', and 'Directory.Packages.props' are toolchain files.",
+            "They are not configured or customized with JSON files. 'diff-share.sh' will ignore these objects.",
+            "The internal actions for the toolchain files are 'copy'/'copy shared', or `ignore` depending on ",
+            "the target repository's values of:",
+            "  - the 'TargetFramework' element in the file 'Directory.Build.props' (a.k.a. target framework moniker - TFM)",
+            "  - the value at the path '.sdk.version' in the file 'global.json' (the .NET SDK version)",
+            "",
+            "In this repository the files listed below are either not used or differ from the templates: the template projects ",
+            "do not have unit tests or benchmark tests."
+        ],
         "PULL_REQUEST_TEMPLATE.md": "ignore",
         "RebuildBenchHistory.yaml": "ignore",
         "codecov.yaml": "ignore",
