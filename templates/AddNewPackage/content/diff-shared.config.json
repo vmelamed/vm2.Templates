@@ -11,35 +11,35 @@
         "command": "code --new-window --wait --diff \"$REMOTE\" \"$LOCAL\" \"$REMOTE\" \"$LOCAL\""
     },
     "$comment": [
-            "Note: The files 'global.json', 'Directory.Build.props', and 'Directory.Packages.props' are toolchain files.",
-            "Their respective object are included below for information only. 'diff-share.sh' will ignore these objects.",
-            "The internal actions for the toolchain files are 'copy' or 'copy shared', or `ignore` depending on ",
-            "the target repository's values of:",
-            "  - the 'TargetFramework' element in the file 'Directory.Build.props' (a.k.a. target framework moniker - TFM)",
-            "  - the value at the path '.sdk.version' in the file 'global.json' (the .NET SDK version)",
-            "compared to the respective values in the source of truth: 'vm2.Templates/templates/AddNewPackage/content'."
-        ],
+        "The files marked with '\"isToolchain\": true' play a role in which .NET version and SDK a repository builds with.",
+        "'diff-shared.sh' applies their 'action' only when both of these values in the target repository match the source of",
+        "truth (SoT), 'vm2.Templates/templates/AddNewPackage/content':",
+        "  - the .NET channel, from the 'TargetFramework' element in 'Directory.Build.props' (e.g. 'net10.0' -> '10.0')",
+        "  - the .NET SDK version, from '.sdk.version' in 'global.json' (e.g. '10.0.404')",
+        "Otherwise the files are 'held': reported, but not changed. This way each repository moves to a new .NET version",
+        "or SDK on its own schedule."
+    ],
     "files": [
         {
-            "$comment": "The file 'global.json' is a toolchain file and is included for information only.",
+            "$comment": "A toolchain file: copied only when the repository's .NET channel and SDK match the SoT's.",
             "sourceFile": "${vm2_repos}/${vm2_sot_shared}/global.json",
             "targetFile": "${target_repo_path}/global.json",
             "action": "copy",
-            "is_toolchain": true
+            "isToolchain": true
         },
         {
-            "$comment": "The file 'global.json' is a toolchain file and is included for information only.",
+            "$comment": "A toolchain file: copied only when the repository's .NET channel and SDK match the SoT's.",
             "sourceFile": "${vm2_repos}/${vm2_sot_shared}/Directory.Build.props",
             "targetFile": "${target_repo_path}/Directory.Build.props",
             "action": "copy shared",
-            "is_toolchain": true
+            "isToolchain": true
         },
         {
-            "$comment": "The file 'global.json' is a toolchain file and is included for information only.",
+            "$comment": "A toolchain file: copied only when the repository's .NET channel and SDK match the SoT's.",
             "sourceFile": "${vm2_repos}/${vm2_sot_shared}/Directory.Packages.props",
             "targetFile": "${target_repo_path}/Directory.Packages.props",
             "action": "copy shared",
-            "is_toolchain": true
+            "isToolchain": true
         },
         {
             "sourceFile": "${vm2_repos}/${vm2_sot_shared}/Directory.Solution.props",
