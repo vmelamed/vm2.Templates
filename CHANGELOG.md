@@ -1,5 +1,19 @@
 # Changelog
 
+## v4.4.0-preview.1 - 2026-12-18
+
+### Added
+
+- extend the schemas of the dif-shared.sh configuration and customization files
+- rename is_toolchain to isToolchain and explain held files
+
+### Internal
+
+- list review findings bottom-up, by current line number
+- add new rule to CONVENTIONS.md
+- extend the document with:
+- improve comments about the toolchain files in the SoT files `diff-shared.config.json` and `diff-shared.custom.json`
+
 ## v4.3.2-preview.3 - 2026-12-07
 
 ### Internal
