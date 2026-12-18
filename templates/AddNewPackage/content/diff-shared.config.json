@@ -11,13 +11,13 @@
         "command": "code --new-window --wait --diff \"$REMOTE\" \"$LOCAL\" \"$REMOTE\" \"$LOCAL\""
     },
     "$comment": [
-        "The files marked with '\"isToolchain\": true' play a role in which .NET version and SDK a repository builds with.",
-        "'diff-shared.sh' applies their 'action' only when both of these values in the target repository match the source of",
-        "truth (SoT), 'vm2.Templates/templates/AddNewPackage/content':",
-        "  - the .NET channel, from the 'TargetFramework' element in 'Directory.Build.props' (e.g. 'net10.0' -> '10.0')",
-        "  - the .NET SDK version, from '.sdk.version' in 'global.json' (e.g. '10.0.404')",
-        "Otherwise the files are 'held': reported, but not changed. This way each repository moves to a new .NET version",
-        "or SDK on its own schedule."
+        "\"isToolchain\": true marks the files that determine which .NET version and SDK a repository builds with.",
+        "'diff-shared.sh' applies their actions only if the repository already has the same versions as the source of truth",
+        "(this directory):",
+        "  - the .NET channel: 'TargetFramework' in 'Directory.Build.props', e.g. 'net10.0' -> '10.0'",
+        "  - the .NET SDK: '.sdk.version' in 'global.json', e.g. '10.0.404'",
+        "Otherwise it holds the files: it reports them, but does not change them. This way, each repository moves to a new",
+        ".NET version or SDK on its own schedule."
     ],
     "files": [
         {
