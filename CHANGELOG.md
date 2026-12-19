@@ -1,5 +1,12 @@
 # Changelog
 
+## v4.4.0-preview.2 - 2026-12-19
+
+### deps
+
+- add using-s to DBp and upgrade assemblies in DPp to 10.0.15
+- refreshed packages.lock.json
+
 ## v4.4.0-preview.1 - 2026-12-18
 
 ### Added
