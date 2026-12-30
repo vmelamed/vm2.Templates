@@ -65,11 +65,6 @@
             "action": "ask to merge"
         },
         {
-            "sourceFile": "${vm2_repos}/${vm2_sot_shared}/.github/dependabot.yml",
-            "targetFile": "${target_repo_path}/.github/dependabot.yml",
-            "action": "copy"
-        },
-        {
             "$comment": "The job definition is shared, input parameters, vars, etc. are different.",
             "sourceFile": "${vm2_repos}/${vm2_sot_shared}/.github/workflows/CI.yaml",
             "targetFile": "${target_repo_path}/.github/workflows/CI.yaml",
@@ -90,16 +85,6 @@
         {
             "sourceFile": "${vm2_repos}/${vm2_sot_shared}/.github/workflows/ClearCache.yaml",
             "targetFile": "${target_repo_path}/.github/workflows/ClearCache.yaml",
-            "action": "copy"
-        },
-        {
-            "sourceFile": "${vm2_repos}/${vm2_sot_shared}/.github/workflows/RefreshLockFiles.yaml",
-            "targetFile": "${target_repo_path}/.github/workflows/RefreshLockFiles.yaml",
-            "action": "copy"
-        },
-        {
-            "sourceFile": "${vm2_repos}/${vm2_sot_shared}/.github/workflows/AutoMerge.yaml",
-            "targetFile": "${target_repo_path}/.github/workflows/AutoMerge.yaml",
             "action": "copy"
         },
         {
