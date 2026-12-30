@@ -204,7 +204,6 @@ For what `setup-repo.sh` configures, see its `--help` and
   - [global.json](global.json)
   - [NuGet.config](templates/AddNewPackage/content/NuGet.config)
 - Workflows from org templates: CI, Prerelease, Release, ClearCache under `.github/workflows/`
-- Dependabot config in `.github/dependabot.yml`
 - Library project `src/<name>/` with SPDX headers and XML docs enabled
 - Standard file structure:
 
@@ -214,14 +213,11 @@ For what `setup-repo.sh` configures, see its `--help` and
   │   ├── CONVENTIONS.md *      # Claude conventions for contributing to the repo
   │   ├── PULL_REQUEST_TEMPLATE.md *
   │   ├── copilot-instructions.md
-  │   ├── dependabot.yml *      # dependabot configuration (see note below)
   │   └── workflows/            # GitHub Actions workflows
-  │       ├── AutoMerge.yaml *
   │       ├── CI.yaml **
   │       ├── ClearCache.yaml *
   │       ├── Prerelease.yaml **
   │       ├── RebuildBenchHistory.yaml *
-  │       ├── RefreshLockFiles.yaml *
   │       └── Release.yaml **
   ├── benchmarks/               # Benchmark projects (recommended)
   │   └── <name>.Benchmarks/
@@ -278,11 +274,6 @@ For what `setup-repo.sh` configures, see its `--help` and
       `Directory.Build.props` and `Directory.Packages.props`, which contain a lot of shared content but also have repo-specific content (e.g. package references, project references, etc.) that needs to be preserved.
 >
 > For more details on how to use the `diff-shared.sh` script, see the [tool's documentation](../vm2.DevOps/docs/diff-shared.md)
-
----
-
-> [!WARNING]
-> Note that GitHub only recognizes the **`dependabot.yml`** filename, not `dependabot.yAml`
 
 ---
 

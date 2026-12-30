@@ -1,52 +1,33 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2025-2026 Val Melamed
 
+# vm2.Templates-specific: GitHub Actions only, and only in the template's workflows -- the source of truth. diff-shared.sh
+# copies the updated workflows to every repository, vm2.Templates's own .github/workflows/ included, so the actions have
+# one writer, like the NuGet packages (update-packages.sh). Not synced from here: this file is not in diff-shared.config.json.
+#
+# NuGet is deliberately not an ecosystem here. Otherwise, Dependabot would bump the shared block of Directory.Packages.props in
+# each repository on its own. See "Dependency Management" in .github/CONVENTIONS.md.
+#
+# For a directory other than "/", Dependabot reads every *.yml/*.yaml file directly in that directory (dependabot-core,
+# github_actions/file_fetcher.rb), so the entry names the workflows directory itself, not the template's root.
+#
+# As in vm2.DevOps, major versions are NOT ignored: for actions a major bump (e.g. actions/checkout v6 -> v7, usually a
+# Node runtime change) is the normal kind of update. The PRs are merged manually.
 version: 2
-registries:
-  github-packages:
-    type: nuget-feed
-    url: https://nuget.pkg.github.com/vmelamed/index.json
-    username: vmelamed
-    password: ${{secrets.GH_PACKAGES_TOKEN}}
-
 updates:
-  # Update NuGet packages
-  - package-ecosystem: "nuget"
-    directory: "/"
-    registries:
-      - github-packages
+  - package-ecosystem: "github-actions"
+    directories:
+      - "/templates/AddNewPackage/content/.github/workflows"
     schedule:
       interval: "weekly"
       day: "monday"
       time: "06:00"
       timezone: "America/New_York"
-    open-pull-requests-limit: 10
-
-    # Group minor and patch updates together
     groups:
-      minor-and-patch:
+      github-actions:
         patterns:
           - "*"
-        update-types:
-          - "minor"
-          - "patch"
-
-    # Review major updates separately
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
-
-    commit-message:
-      prefix: "chore(deps)"
-      include: "scope"
-
-    # no 'labels:' -- Dependabot then applies its defaults ('dependencies' plus the ecosystem, e.g. '.NET',
-    # 'github_actions') and creates them where missing; custom labels that a repo lacks are silently dropped
-
-  # Also update GitHub Actions
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    schedule:
-      interval: "weekly"
     commit-message:
       prefix: "ci"
+    # No 'labels:' on purpose: Dependabot only auto-creates its *default* labels ('dependencies' + the ecosystem
+    # label). Custom labels must already exist in the repo, or they are silently skipped.
